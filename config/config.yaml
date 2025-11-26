@@ -1,0 +1,23 @@
+kafka:
+  bootstrap_servers: "localhost:9092"
+  topic: "web_logs"
+  group_id: "log_consumer_group"
+
+mongodb:
+  host: "localhost"
+  port: 27018
+  username: "root"
+  password: "password"
+  database: "pipeline_db"
+  collection: "raw_logs"
+
+mysql:
+  host: "localhost"
+  port: 3307
+  user: "root"
+  password: "password"
+  database: "pipeline_db"
+
+generator:
+  interval_seconds: 0.5
+
